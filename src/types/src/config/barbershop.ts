@@ -1,0 +1,81 @@
+import type { BarbershopConfig } from "../types/barbershop.ts";
+
+export const barbershopConfig: BarbershopConfig = {
+  id: "barbearia-imperio-moc",
+  name: "Barbearia Império",
+  slogan: "Corte clássico, precisão moderna e resenha de verdade.",
+  currency: "BRL",
+  locale: "pt-BR",
+  theme: {
+    primaryColor: "#141414",
+    secondaryColor: "#1F1F1F",
+    accentColor: "#C59B27",
+    logoUrl: "/assets/logo.png",
+    heroImageUrl: "/assets/hero-barbearia.jpg",
+  },
+  contact: {
+    phoneDisplay: "(38) 99999-0000",
+    whatsappNumber: "5538999990000",
+    instagramHandle: "@barbeariaimperio",
+    address: {
+      street: "Rua Coronel Prates",
+      number: "450",
+      neighborhood: "Centro",
+      city: "Montes Claros",
+      state: "MG",
+      zipCode: "39400-104",
+      mapsUrl: "https://maps.google.com/?q=Montes+Claros+MG",
+    },
+  },
+  businessHours: [
+    { day: "segunda", label: "Segunda-feira", open: null, close: null },
+    { day: "terca", label: "Terça-feira", open: "09:00", close: "20:00" },
+    { day: "quarta", label: "Quarta-feira", open: "09:00", close: "20:00" },
+    { day: "quinta", label: "Quinta-feira", open: "09:00", close: "20:00" },
+    { day: "sexta", label: "Sexta-feira", open: "09:00", close: "21:00" },
+    { day: "sabado", label: "Sábado", open: "08:30", close: "18:00" },
+    { day: "domingo", label: "Domingo", open: null, close: null },
+  ],
+  services: [
+    {
+      id: "corte-social-degrade",
+      name: "Corte Degradê / Social",
+      description: "Alinhamento na navalha, acabamento e finalização.",
+      priceInCents: 4500,
+      durationMinutes: 40,
+      category: "cabelo",
+      popular: true,
+    },
+    {
+      id: "barba-terapia",
+      name: "Barba com Toalha Quente",
+      description: "Modelagem completa, vapor/toalha quente e óleo hidratante.",
+      priceInCents: 3500,
+      durationMinutes: 30,
+      category: "barba",
+    },
+    {
+      id: "combo-completo",
+      name: "Combo Corte + Barba",
+      description: "Pacote completo com cabelo e barba na mesma sessão.",
+      priceInCents: 7000,
+      durationMinutes: 70,
+      category: "combo",
+      popular: true,
+    },
+  ],
+  barbers: [
+    {
+      id: "barb-1",
+      name: "Rafael Silva",
+      role: "Barbeiro Sênior",
+      specialty: "Fade, navalhado e barba clássica",
+      avatarUrl: "/assets/barbeiros/rafael.jpg",
+      availableDays: ["terca", "quarta", "quinta", "sexta", "sabado"],
+    },
+  ],
+  policies: {
+    cancellationNoticeHours: 3,
+    acceptsWalkIns: true,
+  },
+};
